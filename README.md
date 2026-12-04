@@ -10,11 +10,9 @@ A browser-based editor for drawing graphs and exploring algorithms on them. User
 
 ### Flipr · Private project
 
-I built Flipr to research and run trading strategies on Polymarket. I trained machine-learning models and developed rule-based strategies, then compared them using ten months of historical market data.
+I built Flipr to test trading ideas on Polymarket and run them live. I trained machine learning models, wrote rule-based strategies, and compared them by replaying ten months of market data.
 
-The hard part was making those comparisons reliable within a limited compute budget. I investigated gaps in historical quote coverage and checked where simulated fills diverged from live execution. In one month-long replay benchmark, I cut the number of processed events by about **75%** while preserving all **736 simulated fills**.
-
-The Python backtester and live engine share decision logic. The live engine streams market data over WebSockets and reconciles its orders with the exchange.
+Making the backtests reliable meant checking for gaps in the historical data and investigating why simulated fills sometimes differed from live fills. I reworked the replay algorithm to use less memory and compute. The backtester and live engine run the same strategy logic, so a change I test in replay is the same change I run live.
 
 ### [Shoot-It](https://github.com/EladCohen08/Shoot-It)
 
