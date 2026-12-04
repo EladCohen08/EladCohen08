@@ -27,4 +27,3 @@ A Ground News–inspired site that pulls articles from around 40 Israeli outlets
 - **ML and data** · Deep learning, model training and evaluation, text embeddings, clustering
 - **Development tools** · Git, GitHub Actions, pytest, GCC, Make
 
-[LinkedIn](https://www.linkedin.com/in/elad-cohen-cs)
