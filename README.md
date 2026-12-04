@@ -12,13 +12,13 @@ A browser-based editor for drawing graphs and exploring algorithms on them. User
 
 Built a Python backtester and live trading engine for prediction markets. Compared machine-learning models and rule-based strategies on ten months of historical data.
 
-### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
-
-A Ground News–inspired site that pulls articles from around 40 Israeli outlets. It compares headlines, wording, and publication times to group coverage of the same event into a single story. Readers can then compare how outlets cover it and see which stories receive little attention outside one side of the political spectrum.
-
 ### [Shoot-It](https://github.com/EladCohen08/Shoot-It)
 
 My classmates and I sometimes had to submit around 50 screenshots for a single programming assignment. I built Shoot-It to handle the naming and filing. A hotkey lets you capture an area, window, or full screen. Shoot-It numbers the files in the project’s `proof/` folder and copies each capture to the clipboard. It runs on Linux and Windows.
+
+### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
+
+A Ground News–inspired site that pulls articles from around 40 Israeli outlets. It compares headlines, wording, and publication times to group coverage of the same event into a single story. Readers can then compare how outlets cover it and see which stories receive little attention outside one side of the political spectrum.
 
 ## Tech stack
 
