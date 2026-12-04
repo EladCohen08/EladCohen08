@@ -22,7 +22,7 @@ My classmates and I sometimes had to submit around 50 screenshots for a single p
 
 ### [Advanced Wolt](https://github.com/AdvancedWolt/wolt) · Team course project
 
-A food delivery platform with React and React Native clients, an Express API, and MongoDB. I built the mobile sign-in flow, home feed, restaurant and dish search, menus, and add-to-cart interactions.
+Co-developed a full-stack food delivery platform with a React Native app, a Node.js/Express REST API, and MongoDB. I built the mobile flow for signing in, browsing and searching restaurants and dishes, and adding menu items to the cart.
 
 ### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
 
