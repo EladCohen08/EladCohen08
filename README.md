@@ -10,9 +10,7 @@ A browser-based editor for drawing graphs and exploring algorithms on them. User
 
 ### Flipr · Private project
 
-I built Flipr to test trading ideas on Polymarket and run them live. I trained machine learning models, wrote rule-based strategies, and compared them by replaying ten months of market data.
-
-Making the backtests reliable meant checking for gaps in the historical data and investigating why simulated fills sometimes differed from live fills. I reworked the replay algorithm to use less memory and compute. The backtester and live engine run the same strategy logic, so a change I test in replay is the same change I run live.
+I built and ran an automated trader on Polymarket. I used a custom order book backtester to compare rule-based strategies with transformers and gradient-boosted trees. The backtester and live trader share the same strategy logic.
 
 ### [Shoot-It](https://github.com/EladCohen08/Shoot-It)
 
