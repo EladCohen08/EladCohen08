@@ -10,7 +10,9 @@ A browser-based editor for drawing graphs and exploring algorithms on them. User
 
 ### Flipr · Private project
 
-Built a Python backtester and live trading engine for prediction markets. Compared machine-learning models and rule-based strategies on ten months of historical data.
+I built Flipr to research and run trading strategies on Polymarket. I trained machine-learning models, developed rule-based strategies, and compared them by replaying ten months of historical market data.
+
+The Python backtester and live engine share strategy decision logic, so I can test a change in replay using the same logic that runs live. The live engine consumes market data over WebSockets and reconciles its order state with the exchange.
 
 ### [Shoot-It](https://github.com/EladCohen08/Shoot-It)
 
