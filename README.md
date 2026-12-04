@@ -20,6 +20,10 @@ The Python backtester and live engine share decision logic. The live engine stre
 
 My classmates and I sometimes had to submit around 50 screenshots for a single programming assignment. I built Shoot-It to handle the naming and filing. A hotkey lets you capture an area, window, or full screen. Shoot-It numbers the files in the project’s `proof/` folder and copies each capture to the clipboard. It runs on Linux and Windows.
 
+### [Advanced Wolt](https://github.com/AdvancedWolt/wolt) · Team course project
+
+A food delivery platform with React and React Native clients, an Express API, and MongoDB. I built the mobile sign-in flow, home feed, restaurant and dish search, menus, and add-to-cart interactions.
+
 ### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
 
 A site inspired by Ground News that pulls articles from around 40 Israeli outlets. It compares headlines, wording, and publication times to group coverage of the same event into a single story. Readers can then compare how outlets cover it and see which stories receive little attention outside one side of the political spectrum.
