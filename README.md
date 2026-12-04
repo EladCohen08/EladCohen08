@@ -4,15 +4,13 @@ Computer Science student interested in Linux systems, algorithms, security, and 
 
 ## Featured projects
 
-### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
-
-A Ground News–inspired site for Hebrew news. It fetches articles from around 40 Israeli outlets, groups coverage of the same event into one story, and lets readers compare headlines across outlets and see where coverage is missing.
-
-I worked on the article-matching pipeline. The shipped approach raised mean pairwise F1 from **0.469 to 0.637** across three held-out news windows. [Evaluation and trade-offs](https://github.com/EladCohen08/zaviot_hadashot/blob/main/docs/clustering.md)
-
 ### [Graphos](https://github.com/VerticesLTD/Graphos) · [Live demo](https://www.graph-os.com/)
 
 A browser-based editor for drawing graphs and exploring algorithms on them. Users can rewind or step through BFS, DFS, Dijkstra, Prim, and Kruskal while following the highlighted pseudocode. I co-developed the app and worked on its algorithm UI and automated web builds.
+
+### [Zaviot Hadashot](https://github.com/EladCohen08/zaviot_hadashot) · [Live site](https://zaviot.vercel.app)
+
+A Ground News–inspired site that pulls articles from around 40 Israeli outlets. It compares headlines, wording, and publication times to group coverage of the same event into a single story. Readers can then compare how outlets cover it and see which stories receive little attention outside one side of the political spectrum.
 
 ### [Shoot-It](https://github.com/EladCohen08/Shoot-It)
 
